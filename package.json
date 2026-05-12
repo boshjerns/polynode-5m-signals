@@ -1,0 +1,15 @@
+{
+  "name": "polynode-5m-signals",
+  "version": "1.0.0",
+  "description": "Real-time crypto trading signals from Polymarket 5-minute prediction markets via polynode WebSocket",
+  "type": "module",
+  "main": "signal.mjs",
+  "scripts": {
+    "start": "node signal.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.0.0"
+  },
+  "license": "MIT",
+  "author": "Josh Jerns <josh@quantish.live>"
+}
